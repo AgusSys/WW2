@@ -1,0 +1,37 @@
+.filtros{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-bottom:45px;
+
+}
+
+.filtros button{
+
+    background:none;
+
+    border:none;
+
+    color:var(--dorado);
+
+    font-size:1rem;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.filtros button:hover{
+
+    color:white;
+
+    transform:translateY(-2px);
+
+}

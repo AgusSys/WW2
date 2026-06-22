@@ -1,0 +1,61 @@
+body[data-pais="alemania"]{
+    --pais:#8b0000;
+}
+
+body[data-pais="urss"]{
+    --pais:#c40000;
+}
+
+body[data-pais="eeuu"]{
+    --pais:#1f4aa8;
+}
+
+body[data-pais="uk"]{
+    --pais:#2440a8;
+}
+
+body[data-pais="francia"]{
+    --pais:#295fc7;
+}
+
+body[data-pais="italia"]{
+    --pais:#1d7c3b;
+}
+
+h1{
+
+    text-align:center;
+
+    margin-top:35px;
+
+    margin-bottom:40px;
+
+    font-size:3rem;
+
+    letter-spacing:8px;
+
+    color:var(--dorado);
+
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 10px rgba(212,180,131,.25);
+
+}
+
+#contenedor-vehiculos{
+
+    width:min(1400px,95%);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(320px,1fr));
+
+    gap:30px;
+
+    padding-bottom:60px;
+
+}
